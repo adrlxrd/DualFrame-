@@ -353,7 +353,7 @@ function renderPortfolioPage(pf) {
   const videosData = pf.videos || [];
 
   // Render initial view (Photos)
-  const gridHTML = renderGrid(photosData);
+  const gridHTML = renderGrid(photosData, false);
   e.innerHTML = `
       <div class="portfolio-grid" id="portfolio-grid">
         ${gridHTML}
@@ -366,24 +366,32 @@ function renderPortfolioPage(pf) {
   initVideoLightbox();
 }
 
-function renderGrid(items) {
+function renderGrid(items, isVideoType = false) {
   return items.map((item, index) => {
     // Check if this is a video folder with associated video sources
-    // Video folders are identified by having no image and having at least one video in videoSources with matching folderIndex
     const videoSources = window.SITE_CONFIG?.portfolio?.videoSources || [];
     const hasVideoForFolder = videoSources.some(v => v.folderIndex === index);
-    const isVideoFolder = !item.image && hasVideoForFolder;
-    const isEmptyFolder = !item.image && !hasVideoForFolder;
+
+    // Video folders are identified by being on the videos tab and having video sources
+    const isVideoFolder = isVideoType && hasVideoForFolder;
+    const isEmptyFolder = isVideoType && !hasVideoForFolder && !item.image;
 
     // Video card with thumbnail preview (for folders with video sources)
     if (isVideoFolder) {
       // Use the first video for this folder as the preview
       const folderVideos = videoSources.filter(v => v.folderIndex === index);
       const previewVideoSrc = folderVideos[0]?.src || '';
+
+      // If a custom image is set, use that, otherwise use video preview
+      const imagePos = item.imagePosition || 'center center';
+      const thumbnailHTML = item.image
+        ? `<img src="${item.image}" alt="${item.title}" style="width:100%; height:100%; object-fit:cover; object-position:${imagePos};">`
+        : `<video src="${previewVideoSrc}#t=0.1" muted preload="metadata" playsinline style="width:100%; height:100%; object-fit:cover;"></video>`;
+
       return `
         <a href="javascript:void(0)" class="portfolio-card reveal" data-video-src="${previewVideoSrc}" data-video-title="${item.title}" data-video-index="${index}">
           <div class="portfolio-image">
-            <video src="${previewVideoSrc}#t=0.1" muted preload="metadata" playsinline style="width:100%; height:100%; object-fit:cover;"></video>
+            ${thumbnailHTML}
             <div class="video-play-overlay">
               <span></span>
             </div>
@@ -462,7 +470,7 @@ function initPortfolioToggle(photosData, videosData) {
       setTimeout(() => {
         // Swap content
         const newData = targetView === 'photos' ? photosData : videosData;
-        grid.innerHTML = renderGrid(newData);
+        grid.innerHTML = renderGrid(newData, targetView === 'videos');
 
         // Re-apply reveal animations
         const cards = grid.querySelectorAll('.portfolio-card');
@@ -568,7 +576,6 @@ function initVideoLightbox() {
 
   // Prevent duplicate initialization
   if (lightbox.dataset.initialized === 'true') {
-    // Just regenerate tab buttons in case videoSources changed (use filtered sources)
     const tabContainer = lightbox.querySelector('.video-tab-buttons');
     if (tabContainer && filteredVideoSources.length > 0) {
       generateTabButtons(0);
@@ -579,21 +586,16 @@ function initVideoLightbox() {
 
   function openLightbox(folderIndex, videoIndex = 0) {
     if (folderIndex < 0) return;
-
-    // Filter videos for this specific folder
     filterVideoSources(folderIndex);
-
     if (videoIndex < 0 || videoIndex >= filteredVideoSources.length) return;
-
-    // Generate tab buttons with actual titles from config
     generateTabButtons(videoIndex);
-
     updateVideoSource(videoIndex);
-
+    // Ensure native player starts unmuted with full audio
+    lightboxVideo.removeAttribute('muted');
+    lightboxVideo.muted = false;
+    lightboxVideo.volume = 1;
     lightbox.classList.add('visible');
     document.body.style.overflow = 'hidden';
-
-    // Focus trap for accessibility
     lightbox.focus();
   }
 
@@ -609,72 +611,45 @@ function initVideoLightbox() {
     currentVideoIndex = 0;
   }
 
-  // Event delegation on portfolio grid - handles dynamically rendered cards
   const portfolioGrid = document.getElementById('portfolio-grid');
   if (portfolioGrid) {
     portfolioGrid.addEventListener('click', (e) => {
-      // Find the closest portfolio-card with data-video-src
       const card = e.target.closest('.portfolio-card[data-video-src]');
       if (!card) return;
-
-      // Don't open if clicking on play overlay
       if (e.target.closest('.video-play-overlay')) return;
-
       const videoSrc = card.dataset.videoSrc;
       const folderIndex = parseInt(card.dataset.videoIndex, 10);
       if (!videoSrc || isNaN(folderIndex)) return;
-
       e.preventDefault();
-      openLightbox(folderIndex, 0); // Open with folder index, start with first video
+      openLightbox(folderIndex, 0);
     });
   }
 
-  // Close lightbox handlers - ensure buttons work
   closeBtn?.addEventListener('click', (e) => {
     e.stopPropagation();
     closeLightbox();
   });
 
-  // Backdrop click to close
   lightbox.querySelector('.close-overlay')?.addEventListener('click', (e) => {
     e.stopPropagation();
     closeLightbox();
   });
 
-  // ESC key to close
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && lightbox.classList.contains('visible')) {
       closeLightbox();
     }
   });
 
-  // Mute/Unmute
-  muteBtn?.addEventListener('click', (e) => {
-    e.stopPropagation();
-    lightboxVideo.muted = !lightboxVideo.muted;
-    muteBtn.setAttribute('aria-label', lightboxVideo.muted ? 'Unmute' : 'Mute');
-  });
-
-  // Volume control slider
-  volumeSlider?.addEventListener('input', (e) => {
-    lightboxVideo.volume = parseFloat(e.target.value);
-    lightboxVideo.muted = lightboxVideo.volume === 0;
-  });
-
-  // Fullscreen toggle
-  fullscreenBtn?.addEventListener('click', (e) => {
-    e.stopPropagation();
-    if (document.fullscreenElement) {
-      document.exitFullscreen();
-    } else {
-      lightboxVideo.requestFullscreen().catch(() => {});
-    }
-  });
-
-  // Prevent clicks on video/content from bubbling to overlay
   lightbox.querySelector('.video-header')?.addEventListener('click', (e) => e.stopPropagation());
   lightbox.querySelector('video')?.addEventListener('click', (e) => e.stopPropagation());
-  lightbox.querySelector('.video-controls')?.addEventListener('click', (e) => e.stopPropagation());
+
+  // Tab/switcher pill clicks ensure unmuted full audio
+  lightbox.querySelector('.video-tab-buttons')?.addEventListener('click', () => {
+    lightboxVideo.removeAttribute('muted');
+    lightboxVideo.muted = false;
+    lightboxVideo.volume = 1;
+  });
 }
 
 /* ── Testimonials Page ───────────────────────────────────── */

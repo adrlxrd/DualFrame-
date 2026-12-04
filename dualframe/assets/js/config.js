@@ -351,35 +351,38 @@ var SITE_CONFIG = {
         title: "Rider Girl Vishaka",
         category: "AUTOMOTIVE REEL",
         description: "Featured rider spotlight and automotive visual story.",
-        image: null,
+        image: "assets/images/rider-girl-vishaka.png",
         link: "#"
       },
       {
         title: "Lehar Khan & Lico Brand",
         category: "BRAND & SOCIAL REELS",
         description: "Commercial brand campaign and social media reel edits.",
-        image: null,
+        image: "assets/images/lehar-khan.png",
+        imagePosition: "center 32%",
         link: "#"
       },
       {
         title: "K Raheja",
         category: "COMMERCIAL & REAL ESTATE",
         description: "Commercial showcase and architectural visual reel.",
-        image: null,
+        image: "assets/images/k-raheja.png",
         link: "#"
       },
       {
         title: "Jedi Customs",
         category: "CUSTOM AUTOMOTIVE REELS",
         description: "Custom automotive builds and high-energy reel series.",
-        image: null,
+        image: "assets/images/jedi-custom.png",
+        imagePosition: "center 38%",
         link: "#"
       },
       {
         title: "Jack & Jones Junior",
         category: "FASHION & EVENT REEL",
         description: "Halloween party event coverage and high-energy brand reel.",
-        image: null,
+        image: "assets/images/jack-and-jones.png",
+        imagePosition: "center center",
         link: "#"
       }
     ],

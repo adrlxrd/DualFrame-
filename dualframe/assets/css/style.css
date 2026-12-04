@@ -722,8 +722,11 @@ ul { list-style: none; }
 
 /* ── 9. CTA Banner ───────────────────────────────────────── */
 .cta-banner {
-  background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary));
-  border-radius: var(--radius); padding: 60px 48px; text-align: center; color: white;
+  background-image: linear-gradient(rgba(15, 15, 15, 0.62), rgba(130, 15, 20, 0.68)), url('../images/camera.png');
+  background-size: cover;
+  background-position: center center;
+  border-radius: var(--radius); padding: 90px 40px; text-align: center; color: white;
+  min-height: 440px;
 }
 .cta-banner h2 { font-family: var(--font-heading); font-size: clamp(1.6rem,3.5vw,2.5rem); margin-bottom: 16px; }
 .cta-banner p { font-size: 1.1rem; opacity: .85; margin-bottom: 32px; max-width: 560px; margin-left: auto; margin-right: auto; }
