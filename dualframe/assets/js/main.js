@@ -392,9 +392,6 @@ function renderGrid(items, isVideoType = false) {
         <a href="javascript:void(0)" class="portfolio-card reveal" data-video-src="${previewVideoSrc}" data-video-title="${item.title}" data-video-index="${index}">
           <div class="portfolio-image">
             ${thumbnailHTML}
-            <div class="video-play-overlay">
-              <span><svg viewBox="0 0 24 24" width="20" height="20" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-            </div>
           </div>
           <div class="card-body">
             <div class="card-category">${item.category}</div>

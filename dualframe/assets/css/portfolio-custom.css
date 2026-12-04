@@ -80,38 +80,9 @@
 
 /* Video Play Overlay for portfolio cards */
 .portfolio-card .video-play-overlay {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    pointer-events: none;
+    display: none;
 }
-.portfolio-card:hover .video-play-overlay {
-    opacity: 1;
-}
-.portfolio-card .video-play-overlay span {
-    width: 52px;
-    height: 52px;
-    background: #DC2626;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 8px 20px rgba(220, 38, 38, 0.45);
-    transition: transform 0.3s ease;
-    transform: scale(0);
-    opacity: 0;
-}
-.portfolio-card .video-play-overlay span svg {
-    margin-left: 4px;
-}
-.portfolio-card:hover .video-play-overlay span {
-    transform: scale(1.1);
-    opacity: 1;
-}
+
 
 /* Portfolio card hover styling - matches index.html service cards */
 .portfolio-card {
@@ -137,6 +108,14 @@
     width: 40px;
     height: 40px;
     color: #666;
+}
+
+/* Remove header elements from lightbox */
+.video-lightbox .video-controls,
+.video-lightbox .volume-wrap,
+.video-lightbox .mute-btn,
+.video-lightbox .fullscreen-btn {
+    display: none !important;
 }
 
 /* Lightbox/Modal for video playback - Fixed with proper z-index and styling */
