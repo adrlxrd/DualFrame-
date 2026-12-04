@@ -166,6 +166,7 @@
     align-items: center;
     margin-bottom: 16px;
     z-index: 100000;
+    gap: 16px;
 }
 .video-lightbox .video-header .video-title {
     color: #fff;
@@ -193,6 +194,25 @@
 }
 .video-lightbox .video-tab-btn:hover:not(.active) {
     background: rgba(255, 255, 255, 0.2);
+}
+.video-lightbox .close-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+.video-lightbox .close-btn:hover {
+    background: #E52E2D;
+    border-color: #E52E2D;
 }
 .video-lightbox .video-controls {
     position: relative;

@@ -504,9 +504,6 @@ function initVideoLightbox() {
   const lightbox = document.querySelector('.video-lightbox');
   const lightboxVideo = lightbox ? lightbox.querySelector('video') : null;
   const closeBtn = lightbox?.querySelector('.close-btn');
-  const fullscreenBtn = lightbox?.querySelector('.fullscreen-btn');
-  const muteBtn = lightbox?.querySelector('.mute-btn');
-  const volumeSlider = lightbox?.querySelector('.volume-slider');
   const allVideoSources = window.SITE_CONFIG?.portfolio?.videoSources || [];
 
   if (!lightbox || !lightboxVideo) return;
@@ -553,6 +550,7 @@ function initVideoLightbox() {
       lightboxVideo.src = videoSrc;
     }
     lightboxVideo.load();
+    lightboxVideo.removeAttribute('muted');
     lightboxVideo.muted = false; // Always unmuted by default
     lightboxVideo.volume = 1; // Full volume
     // Pause and reset when switching
