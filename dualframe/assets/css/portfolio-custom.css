@@ -93,23 +93,34 @@
     opacity: 1;
 }
 .portfolio-card .video-play-overlay span {
-    width: 40px;
-    height: 40px;
-    background: rgba(255, 255, 255, 0.9);
+    width: 52px;
+    height: 52px;
+    background: #DC2626;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #000;
-    font-size: 1.2rem;
-    font-weight: bold;
+    box-shadow: 0 8px 20px rgba(220, 38, 38, 0.45);
     transition: transform 0.3s ease;
     transform: scale(0);
     opacity: 0;
 }
+.portfolio-card .video-play-overlay span svg {
+    margin-left: 4px;
+}
 .portfolio-card:hover .video-play-overlay span {
-    transform: scale(1);
+    transform: scale(1.1);
     opacity: 1;
+}
+
+/* Portfolio card hover styling - matches index.html service cards */
+.portfolio-card {
+    transition: all 0.3s ease;
+}
+.portfolio-card:hover {
+    transform: translateY(-4px);
+    border: 1.5px solid #DC2626;
+    box-shadow: 0 16px 36px rgba(220, 38, 38, 0.12);
 }
 
 /* Empty Folder State Icon */

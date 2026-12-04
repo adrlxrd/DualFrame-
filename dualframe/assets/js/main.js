@@ -393,7 +393,7 @@ function renderGrid(items, isVideoType = false) {
           <div class="portfolio-image">
             ${thumbnailHTML}
             <div class="video-play-overlay">
-              <span></span>
+              <span><svg viewBox="0 0 24 24" width="20" height="20" fill="#FFFFFF" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
             </div>
           </div>
           <div class="card-body">
