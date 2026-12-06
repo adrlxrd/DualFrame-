@@ -289,53 +289,112 @@ var SITE_CONFIG = {
     // PHOTOS: 6 original photography project folders
     photos: [
       {
-        title: "Urban Moto Chronicles",
-        category: "Cinematic Film",
+        title: "Superbike Track Series",
+        category: "MOTORSPORT & TRACK",
         description:
-          "High-octane motorcycle cinematography capturing the energy of city streets at twilight.",
-        image: "assets/images/urban-moto-chronicles.jpg",
-        link: "project.html?p=urban-moto-chronicles"
+          "High-speed circuit action, lean angles, and paddock coverage from track day sessions.",
+        image: "assets/images/01-375.jpg",
+        link: "project.html?p=urban-moto-chronicles",
+        gallery: [
+          "assets/images/01-375.jpg",
+          "assets/images/3RD_4031.jpg",
+          "assets/images/3RD_4445.jpg",
+          "assets/images/3RD_4454.jpg",
+          "assets/images/3RD_4473.jpg",
+          "assets/images/3RD_4536.jpg",
+          "assets/images/3RD_4551.jpg",
+          "assets/images/3RD_4564.jpg",
+          "assets/images/126A8191.jpg",
+          "assets/images/126A8235.jpg",
+          "assets/images/126A8254.jpg"
+        ]
       },
       {
-        title: "Monochrome Studio Series",
-        category: "Commercial Photography",
+        title: "D'YAVOL",
+        category: "LUXURY SPIRITS & LIFESTYLE",
         description:
-          "Minimalist studio product photography emphasizing texture, glass reflections, and clean lighting.",
-        image: "assets/images/trumpet.jpg",
-        link: "project.html?p=monochrome-studio-series"
+          "High-contrast nightlife and luxury spirits campaign capturing bold bar aesthetics and signature pours.",
+        image: "assets/images/1-2.jpg",
+        link: "project.html?p=monochrome-studio-series",
+        gallery: [
+          "assets/images/1-2.jpg",
+          "assets/images/1-3.jpg",
+          "assets/images/1-4.jpg",
+          "assets/images/1-5.jpg",
+          "assets/images/1-6.jpg",
+          "assets/images/1-7.jpg",
+          "assets/images/1-8.jpg",
+          "assets/images/1-9.jpg",
+          "assets/images/1.jpg"
+        ]
       },
       {
-        title: "Pulse Streetwear Campaign",
-        category: "Social Media & Reels",
+        title: "Red Carpet & Launch Night",
+        category: "EVENT & CELEBRITY",
         description:
-          "Fast-paced, stylized vertical video series generating over 2.4M views on Instagram.",
-        image: "assets/images/portrait.jpg",
-        link: "project.html?p=pulse-streetwear"
+          "Candid premiere moments, brand launch coverage, and celebrity portrait frames.",
+        image: "assets/images/126A6445.jpg",
+        link: "project.html?p=pulse-streetwear",
+        gallery: [
+          "assets/images/126A6445.jpg",
+          "assets/images/126A6454.jpg",
+          "assets/images/126A6574.jpg",
+          "assets/images/126A6809.jpg",
+          "assets/images/IMG_9544.JPG",
+          "assets/images/IMG_9545.JPG"
+        ]
       },
       {
-        title: "Horizon Travel Documentary",
-        category: "Documentary Video",
+        title: "Valley Run Stunt Arena",
+        category: "STUNT & ACTION",
         description:
-          "A cinematic visual journey through rugged landscapes featuring 4K aerial drone sequences.",
-        image: "assets/images/portrait23.jpg",
-        link: "project.html?p=horizon-travel-documentary"
+          "Raw wheelie frames, burnout smoke, and high-adrenaline motorsport photography from Valley Run.",
+        image: "assets/images/valleyrun 2025-164.jpg",
+        link: "project.html?p=horizon-travel-documentary",
+        gallery: [
+          "assets/images/valleyrun 2025-164.jpg",
+          "assets/images/valleyrun 2025-26.jpg",
+          "assets/images/valleyrun 2025-79.jpg",
+          "assets/images/valleyrun 2025-123.jpg",
+          "assets/images/valleyrun 2025-131.jpg",
+          "assets/images/valleyrun 2025-31.jpg",
+          "assets/images/01-424.jpg"
+        ]
       },
       {
-        title: "Artisan Coffee Roasters",
-        category: "Brand Story",
+        title: "Golden Hour Portraits",
+        category: "LIFESTYLE & PORTRAIT",
         description:
-          "A sensory exploration of artisanal coffee making, from raw beans to espresso pour.",
-        image: "assets/images/portrait24.jpg",
-        link: "project.html?p=artisan-coffee-roasters"
+          "Natural-light editorial portraits capturing expressive frames and outdoor warmth.",
+        image: "assets/images/valleyrun 2025-1186.jpg",
+        imagePosition: "center 15%",
+        link: "project.html?p=artisan-coffee-roasters",
+        gallery: [
+          "assets/images/valleyrun 2025-1186.jpg",
+          "assets/images/valleyrun 2025-1181.jpg",
+          "assets/images/1-809.jpg",
+          "assets/images/1-794.jpg",
+          "assets/images/1-766.jpg"
+        ]
       },
       {
-        title: "Velocita Automotive Showcase",
-        category: "Automotive Film",
+        title: "Classic Car Heritage Rally",
+        category: "VINTAGE AUTOMOTIVE",
         description:
-          "Precision tracking shots and aggressive sound design highlighting bespoke luxury vehicles.",
-        image: "assets/images/portrait25.jpg",
-        link: "project.html?p=velocita-automotive-showcase"
-      }
+          "Timeless vintage automobiles, heritage street rallies, and collector car showcases.",
+        image: "assets/images/3RD_7463.jpg",
+        link: "project.html?p=velocita-automotive-showcase",
+        gallery: [
+          "assets/images/3RD_7463.jpg",
+          "assets/images/3RD_7479-2.jpg",
+          "assets/images/3RD_7491.jpg",
+          "assets/images/3RD_7521.jpg",
+          "assets/images/3RD_7565.jpg",
+          "assets/images/3RD_7576.jpg",
+          "assets/images/3RD_7578.jpg",
+          "assets/images/3RD_7603.jpg"
+        ]
+      },
     ],
 
     // VIDEOS: 2 folders with videos, 4 empty placeholders for future videos
@@ -390,20 +449,20 @@ var SITE_CONFIG = {
     // Internal data: video sources for each folder (indexed by folder index in videos array)
     videoSources: [
       // Folder 0 (Automotive Showcase) - 2 videos
-      { title: "Xtreme Reflection - Valley Run", src: "assets/videos/xtreme-valley-reel.mp4", folderIndex: 0 },
-      { title: "Honda City Long Form", src: "assets/videos/honda-city-long.mp4", folderIndex: 0 },
+      { title: "Xtreme Reflection - Valley Run", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587679/Xtreme_reflection_-_valley_run_reel_1.mp4", folderIndex: 0 },
+      { title: "Honda City Long Form", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587622/honda-city-hd.mp4", folderIndex: 0 },
       // Folder 1 (Rider Girl Vishaka) - 1 video
-      { title: "Rider Girl Vishaka", src: "assets/videos/rider-girl-vishaka.mp4", folderIndex: 1 },
+      { title: "Rider Girl Vishaka", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587697/rider-girl-vishaka-final.mp4", folderIndex: 1 },
       // Folder 2 (Lehar Khan & Lico Brand) - 2 videos
-      { title: "Lehar Khan Reel", src: "assets/videos/lehar-khan-reel.mov", folderIndex: 2 },
-      { title: "Lico Brand Post", src: "assets/videos/lico-brand-post.mov", folderIndex: 2 },
+      { title: "Lehar Khan Reel", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587591/lehar-khan-hd.mp4", folderIndex: 2 },
+      { title: "Lico Brand Post", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587652/lico_brand_post_1.mp4", folderIndex: 2 },
       // Folder 3 (K Raheja) - 1 video
-      { title: "K Raheja", src: "assets/videos/k-raheja.mp4", folderIndex: 3 },
+      { title: "K Raheja", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587705/Valletta_KRC_1_october_juhu__reel.mp4", folderIndex: 3 },
       // Folder 4 (Jedi Customs) - 2 videos
-      { title: "Jedi Customs Reel 1", src: "assets/videos/jedi-customs-reel-1.mp4", folderIndex: 4 },
-      { title: "Jedi Customs Reel 2", src: "assets/videos/jedi-customs-reel-2.mp4", folderIndex: 4 },
+      { title: "Jedi Customs Reel 1", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587701/jedi_customs_reel_1_1.mp4", folderIndex: 4 },
+      { title: "Jedi Customs Reel 2", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587680/jedi_customs_reel_2_1.mp4", folderIndex: 4 },
       // Folder 5 (Jack & Jones Junior) - 1 video
-      { title: "Jack & Jones Junior Halloween Party", src: "assets/videos/jack-and-jones-halloween.mp4", folderIndex: 5 }
+      { title: "Jack & Jones Junior Halloween Party", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587663/jack_and_jones_junior_halloween_party_reel_1.mp4", folderIndex: 5 }
     ],
 
     // Legacy items array for backwards compatibility
@@ -413,14 +472,22 @@ var SITE_CONFIG = {
         category: "Cinematic Film",
         description:
           "High-octane motorcycle cinematography capturing the energy of city streets at twilight.",
-        image: "assets/images/urban-moto-chronicles.jpg",
+        image: "assets/images/01-375.jpg",
         slug: "urban-moto-chronicles",
         link: "project.html?p=urban-moto-chronicles",
         folder: "assets/work/urban-moto-chronicles",
         media: [
-          // "photo-01.jpg",
-          // "film.mp4",
-          // { youtube: "VIDEO_ID" },
+          "assets/images/01-375.jpg",
+          "assets/images/3RD_4031.jpg",
+          "assets/images/3RD_4445.jpg",
+          "assets/images/3RD_4454.jpg",
+          "assets/images/3RD_4473.jpg",
+          "assets/images/3RD_4536.jpg",
+          "assets/images/3RD_4551.jpg",
+          "assets/images/3RD_4564.jpg",
+          "assets/images/126A8191.jpg",
+          "assets/images/126A8235.jpg",
+          "assets/images/126A8254.jpg"
         ],
       },
       {
@@ -428,12 +495,20 @@ var SITE_CONFIG = {
         category: "Commercial Photography",
         description:
           "Minimalist studio product photography emphasizing texture, glass reflections, and clean lighting.",
-        image: "assets/images/trumpet.jpg",
+        image: "assets/images/1-2.jpg",
         slug: "monochrome-studio-series",
         link: "project.html?p=monochrome-studio-series",
         folder: "assets/work/monochrome-studio-series",
         media: [
-          // "photo-01.jpg",
+          "assets/images/1-2.jpg",
+          "assets/images/1-3.jpg",
+          "assets/images/1-4.jpg",
+          "assets/images/1-5.jpg",
+          "assets/images/1-6.jpg",
+          "assets/images/1-7.jpg",
+          "assets/images/1-8.jpg",
+          "assets/images/1-9.jpg",
+          "assets/images/1.jpg"
         ],
       },
       {
@@ -441,18 +516,18 @@ var SITE_CONFIG = {
         category: "Social Media & Reels",
         description:
           "Fast-paced, stylized vertical video series generating over 2.4M views on Instagram.",
-        image: "assets/images/portrait.jpg",
+        image: "assets/images/126A6445.jpg",
         slug: "pulse-streetwear",
         link: "project.html?p=pulse-streetwear",
         client: "Pulse",
         services: ["Photography", "Social Media"],
         media: [
-          "assets/images/portrait23.jpg",
-          "assets/images/portrait24.jpg",
-          "assets/images/portrait25.jpg",
-          "assets/images/taj-walk-portrait.jpg",
-          "assets/images/premiere-event.jpg",
-          "assets/images/floral-jacket-portrait.jpg",
+          "assets/images/126A6445.jpg",
+          "assets/images/126A6454.jpg",
+          "assets/images/126A6574.jpg",
+          "assets/images/126A6809.jpg",
+          "assets/images/IMG_9544.JPG",
+          "assets/images/IMG_9545.JPG"
         ],
       },
       {
@@ -460,14 +535,18 @@ var SITE_CONFIG = {
         category: "Documentary Video",
         description:
           "A cinematic visual journey through rugged landscapes featuring 4K aerial drone sequences.",
-        image: null,
+        image: "assets/images/valleyrun 2025-164.jpg",
         slug: "horizon-travel-documentary",
         link: "project.html?p=horizon-travel-documentary",
         folder: "assets/work/horizon-travel-documentary",
         media: [
-          // "photo-01.jpg",
-          // "film.mp4",
-          // { youtube: "VIDEO_ID" },
+          "assets/images/valleyrun 2025-164.jpg",
+          "assets/images/valleyrun 2025-26.jpg",
+          "assets/images/valleyrun 2025-79.jpg",
+          "assets/images/valleyrun 2025-123.jpg",
+          "assets/images/valleyrun 2025-131.jpg",
+          "assets/images/valleyrun 2025-31.jpg",
+          "assets/images/01-424.jpg"
         ],
       },
       {
@@ -475,14 +554,16 @@ var SITE_CONFIG = {
         category: "Brand Story",
         description:
           "A sensory exploration of artisanal coffee making, from raw beans to espresso pour.",
-        image: null,
+        image: "assets/images/valleyrun 2025-1186.jpg",
         slug: "artisan-coffee-roasters",
         link: "project.html?p=artisan-coffee-roasters",
         folder: "assets/work/artisan-coffee-roasters",
         media: [
-          // "photo-01.jpg",
-          // "film.mp4",
-          // { youtube: "VIDEO_ID" },
+          "assets/images/valleyrun 2025-1186.jpg",
+          "assets/images/valleyrun 2025-1181.jpg",
+          "assets/images/1-809.jpg",
+          "assets/images/1-794.jpg",
+          "assets/images/1-766.jpg"
         ],
       },
       {
@@ -490,14 +571,19 @@ var SITE_CONFIG = {
         category: "Automotive Film",
         description:
           "Precision tracking shots and aggressive sound design highlighting bespoke luxury vehicles.",
-        image: null,
+        image: "assets/images/3RD_7463.jpg",
         slug: "velocita-automotive-showcase",
         link: "project.html?p=velocita-automotive-showcase",
         folder: "assets/work/velocita-automotive-showcase",
         media: [
-          // "photo-01.jpg",
-          // "film.mp4",
-          // { youtube: "VIDEO_ID" },
+          "assets/images/3RD_7463.jpg",
+          "assets/images/3RD_7479-2.jpg",
+          "assets/images/3RD_7491.jpg",
+          "assets/images/3RD_7521.jpg",
+          "assets/images/3RD_7565.jpg",
+          "assets/images/3RD_7576.jpg",
+          "assets/images/3RD_7578.jpg",
+          "assets/images/3RD_7603.jpg"
         ],
       },
     ],

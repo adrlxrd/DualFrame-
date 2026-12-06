@@ -422,10 +422,11 @@ function renderGrid(items, isVideoType = false) {
     }
 
     // Regular image card
+    const imagePos = item.imagePosition || 'center center';
     return `
       <a href="${item.link || '#'}" class="portfolio-card reveal">
         <div class="portfolio-image">
-          <img src="${item.image}" alt="${item.title}">
+          <img src="${item.image}" alt="${item.title}" style="width:100%; height:100%; object-fit:cover; object-position:${imagePos};">
         </div>
         <div class="card-body">
           <div class="card-category">${item.category}</div>

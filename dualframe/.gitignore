@@ -1,0 +1,5 @@
+# Video assets served via Cloudinary CDN — keep repo lightweight for Vercel
+assets/videos/
+*.mp4
+*.mov
+*.MOV
