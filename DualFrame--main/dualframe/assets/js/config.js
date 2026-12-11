@@ -29,10 +29,26 @@ var SITE_CONFIG = {
 
   /* ── Navigation (shown on every page) ──────────────────── */
   navigation: [
-    { text: "Home", href: "index.html", icon: "🏠" },
-    { text: "About", href: "about.html", icon: "👥" },
-    { text: "Services", href: "services.html", icon: "⚡" },
-    { text: "Portfolio", href: "portfolio.html", icon: "💼" },
+    {
+      text: "Home",
+      href: "index.html",
+      icon: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/></svg>`,
+    },
+    {
+      text: "About",
+      href: "about.html",
+      icon: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c0-3 2.5-5 5.5-5s5.5 2 5.5 5"/><circle cx="16.5" cy="9" r="2.5"/><path d="M16.5 14c2.2 0 4 1.5 4 4"/></svg>`,
+    },
+    {
+      text: "Services",
+      href: "services.html",
+      icon: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="1.8"/><polygon points="3,11 2.5,7.8 20,5 20.5,8.2"/><line x1="8.6" y1="10.1" x2="9.8" y2="6.6"/><line x1="14.5" y1="9.15" x2="15.7" y2="5.7"/><polygon points="10.5,13.6 10.5,18.4 14.8,16"/></svg>`,
+    },
+    {
+      text: "Portfolio",
+      href: "portfolio.html",
+      icon: `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="12" cy="7.2" r="1.2"/><circle cx="12" cy="16.8" r="1.2"/><circle cx="7.2" cy="12" r="1.2"/><circle cx="16.8" cy="12" r="1.2"/><path d="M12 20.5h9"/></svg>`,
+    },
   ],
   navCTA: { text: "Start a Project", href: "contact.html" },
 
@@ -53,21 +69,21 @@ var SITE_CONFIG = {
       "From concept to final cut — visual storytelling built to captivate",
     items: [
       {
-        icon: "🎥",
+        icon: `<svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="6.5" r="2.5"/><circle cx="13.5" cy="6.5" r="2.5"/><rect x="4" y="9.5" width="12" height="9.5" rx="2"/><path d="M2 12h2v4.5H2z"/><path d="M16 12l5-2v8.5l-5-2z"/><line x1="7" y1="15.5" x2="11" y2="15.5"/></svg>`,
         title: "Video Production",
         description:
           "Cinematic brand films, commercial spots, high-energy reels, and product videos crafted with studio precision.",
         link: "services.html",
       },
       {
-        icon: "📸",
+        icon: `<svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M7 6V4.5A1.5 1.5 0 0 1 8.5 3h3A1.5 1.5 0 0 1 13 4.5V6"/><circle cx="13.5" cy="13" r="3.8"/><circle cx="13.5" cy="13" r="1.4"/><rect x="6" y="9" width="2.5" height="2" rx="0.5"/></svg>`,
         title: "Photography",
         description:
           "Editorial product photography, lifestyle shoots, and creative visual campaigns tailored to your brand identity.",
         link: "services.html",
       },
       {
-        icon: "📱",
+        icon: `<svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.75"/><circle cx="18" cy="5.5" r="2.75"/><circle cx="18" cy="18.5" r="2.75"/><line x1="8.4" y1="10.7" x2="15.6" y2="6.8"/><line x1="8.4" y1="13.3" x2="15.6" y2="17.2"/></svg>`,
         title: "Social Media",
         description:
           "End-to-end social strategy, short-form viral video production, creator management, and performance-driven content.",
@@ -103,25 +119,25 @@ var SITE_CONFIG = {
     },
     values: [
       {
-        icon: "🎬",
+        icon: `<svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="1.8"/><polygon points="3,11 2.5,7.8 20,5 20.5,8.2"/><line x1="8.6" y1="10.1" x2="9.8" y2="6.6"/><line x1="14.5" y1="9.15" x2="15.7" y2="5.7"/><polygon points="10.5,13.6 10.5,18.4 14.8,16"/></svg>`,
         title: "Cinematic Excellence",
         description:
           "Every frame is composed with purpose, precision, and passion.",
       },
       {
-        icon: "⚡",
+        icon: `<svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><polygon points="8,8.5 8,15.5 13,12"/><polygon points="13,8.5 13,15.5 18,12"/></svg>`,
         title: "Agile Creativity",
         description:
           "Fast turnaround times tailored for fast-moving social media landscapes.",
       },
       {
-        icon: "🤝",
+        icon: `<svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="3.5" height="6.5" rx="1.75"/><rect x="17.5" y="13" width="3.5" height="6.5" rx="1.75"/></svg>`,
         title: "Collaborative Spirit",
         description:
           "We treat our clients as creative partners from script to screen.",
       },
       {
-        icon: "📈",
+        icon: `<svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><polygon points="10,8.5 10,15.5 16,12"/></svg>`,
         title: "Audience Impact",
         description:
           "Content engineered not just to look good, but to captivate and convert.",
@@ -164,67 +180,44 @@ var SITE_CONFIG = {
       "Full-spectrum visual production and social growth for modern brands",
     items: [
       {
-        icon: "🎥",
-        title: "Commercial & Brand Films",
+        icon: `<svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="6.5" r="2.5"/><circle cx="13.5" cy="6.5" r="2.5"/><rect x="4" y="9.5" width="12" height="9.5" rx="2"/><path d="M2 12h2v4.5H2z"/><path d="M16 12l5-2v8.5l-5-2z"/><line x1="7" y1="15.5" x2="11" y2="15.5"/></svg>`,
+        title: "Videography",
         description:
           "Cinematic storytelling designed to build emotional resonance, launch flagship products, and position your brand at the pinnacle of your industry.",
         features: [
-          "Storyboarding & Scriptwriting",
-          "Cinematic 4K/6K Filming",
-          "Professional Lighting & Sound",
-          "Custom Sound Design & Color Grade",
+          "Events",
+          "Weddings",
+          "Automotive",
+          "Social Media Creators",
+          "Product",
+          "Fashion",
+          "Long-Form Videos",
+          "Podcast",
+          "Interviews",
         ],
       },
       {
-        icon: "📸",
-        title: "Commercial Photography",
+        icon: `<svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><path d="M7 6V4.5A1.5 1.5 0 0 1 8.5 3h3A1.5 1.5 0 0 1 13 4.5V6"/><circle cx="13.5" cy="13" r="3.8"/><circle cx="13.5" cy="13" r="1.4"/><rect x="6" y="9" width="2.5" height="2" rx="0.5"/></svg>`,
+        title: "Photography",
         description:
           "Crisp, studio-grade product photography, evocative lifestyle shoots, and creative campaign imagery ready for e-commerce, digital ads, and billboards.",
-        features: [
-          "Studio Product Photography",
-          "Lifestyle & On-Location Shoots",
-          "Creative Art Direction",
-          "High-End Retouching",
-        ],
+        features: ["Events", "Product", "Automobile", "Weddings", "Fashion"],
       },
       {
-        icon: "📱",
-        title: "Social Media Content & Reels",
+        icon: `<svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.75"/><circle cx="18" cy="5.5" r="2.75"/><circle cx="18" cy="18.5" r="2.75"/><line x1="8.4" y1="10.7" x2="15.6" y2="6.8"/><line x1="8.4" y1="13.3" x2="15.6" y2="17.2"/></svg>`,
+        title: "Social Media",
         description:
-          "High-volume, scroll-stopping short-form video production engineered specifically for Instagram Reels, TikTok, and YouTube Shorts.",
+          "End-to-end social strategy, creator management, and performance-driven content to grow your brand across every platform.",
         features: [
-          "Trending Audio & Formats",
-          "Rapid Batch Production",
-          "Hook & Retention Optimization",
-          "Captioning & Motion Graphics",
+          "Social Media Managing",
+          "Social Media Marketing",
+          "Scripting",
+          "Copywriting",
+          "Brand Management",
         ],
       },
       {
-        icon: "🚁",
-        title: "Aerial & Drone Videography",
-        description:
-          "Licensed drone pilots capturing breathtaking landscape, automotive, and architectural perspectives from above.",
-        features: [
-          "4K Aerial Footage",
-          "Dynamic FPV Drone Racing & Tracking",
-          "Architectural Perspectives",
-          "Automotive Tracking",
-        ],
-      },
-      {
-        icon: "🎨",
-        title: "Post-Production & VFX",
-        description:
-          "Seamless editing, Hollywood-grade color correction, 2D/3D motion design, and audio mastering that give your films an undeniable polish.",
-        features: [
-          "Color Grading & LUT Mastery",
-          "Sound Design & Audio Mastering",
-          "Motion Graphics & Titles",
-          "VFX & Compositing",
-        ],
-      },
-      {
-        icon: "📊",
+        icon: `<svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 6a8.5 8.5 0 0 1 0 12"/></svg>`,
         title: "Creative Strategy & Campaigns",
         description:
           "Strategic campaign planning, brand messaging alignment, content roadmaps, and distribution guidance to ensure your media achieves peak reach.",
@@ -272,21 +265,6 @@ var SITE_CONFIG = {
     pageTitle: "Our Work",
     pageSubtitle:
       "A selection of cinematic films, photography campaigns, and viral reels",
-    /* HOW TO ADD A PROJECT PAGE
-       1. Give the item a unique `slug` (lowercase, dashes) and set
-          link: "project.html?p=<slug>"   -> the card now opens that project's page.
-       2. Put the files in assets/work/<slug>/ and list them in `media`.
-          Optional: `folder` lets you write bare file names.
-       3. Each media entry can be:
-            "photo-01.jpg"                                  a photo
-            "reel.mp4"                                      a video file
-            { src: "reel.mp4", poster: "reel.jpg",
-              caption: "Instagram reel" }                   video with thumbnail + caption
-            { youtube: "dQw4w9WgXcQ" }                      YouTube video (the ID after v=)
-       4. Optional extra info shown on the page: client, year, services, role.
-       Cards whose link is still "portfolio.html" just stay on this page. */
-
-    // PHOTOS: 6 original photography project folders
     photos: [
       {
         title: "Superbike Track Series",
@@ -306,8 +284,8 @@ var SITE_CONFIG = {
           "assets/images/3RD_4564.jpg",
           "assets/images/126A8191.jpg",
           "assets/images/126A8235.jpg",
-          "assets/images/126A8254.jpg"
-        ]
+          "assets/images/126A8254.jpg",
+        ],
       },
       {
         title: "D'YAVOL",
@@ -325,8 +303,8 @@ var SITE_CONFIG = {
           "assets/images/1-7.jpg",
           "assets/images/1-8.jpg",
           "assets/images/1-9.jpg",
-          "assets/images/1.jpg"
-        ]
+          "assets/images/1.jpg",
+        ],
       },
       {
         title: "Red Carpet & Launch Night",
@@ -341,8 +319,8 @@ var SITE_CONFIG = {
           "assets/images/126A6574.jpg",
           "assets/images/126A6809.jpg",
           "assets/images/IMG_9544.JPG",
-          "assets/images/IMG_9545.JPG"
-        ]
+          "assets/images/IMG_9545.JPG",
+        ],
       },
       {
         title: "Valley Run Stunt Arena",
@@ -358,8 +336,8 @@ var SITE_CONFIG = {
           "assets/images/valleyrun 2025-123.jpg",
           "assets/images/valleyrun 2025-131.jpg",
           "assets/images/valleyrun 2025-31.jpg",
-          "assets/images/01-424.jpg"
-        ]
+          "assets/images/01-424.jpg",
+        ],
       },
       {
         title: "Golden Hour Portraits",
@@ -374,8 +352,8 @@ var SITE_CONFIG = {
           "assets/images/valleyrun 2025-1181.jpg",
           "assets/images/1-809.jpg",
           "assets/images/1-794.jpg",
-          "assets/images/1-766.jpg"
-        ]
+          "assets/images/1-766.jpg",
+        ],
       },
       {
         title: "Classic Car Heritage Rally",
@@ -392,26 +370,25 @@ var SITE_CONFIG = {
           "assets/images/3RD_7565.jpg",
           "assets/images/3RD_7576.jpg",
           "assets/images/3RD_7578.jpg",
-          "assets/images/3RD_7603.jpg"
-        ]
+          "assets/images/3RD_7603.jpg",
+        ],
       },
     ],
 
-    // VIDEOS: 2 folders with videos, 4 empty placeholders for future videos
     videos: [
       {
         title: "Automotive Showcase",
         category: "AUTOMOTIVE FILMS",
         description: "Featured automotive reels and long-form films.",
         image: null,
-        link: "#"
+        link: "#",
       },
       {
         title: "Rider Girl Vishaka",
         category: "AUTOMOTIVE REEL",
         description: "Featured rider spotlight and automotive visual story.",
         image: "assets/images/rider-girl-vishaka.png",
-        link: "#"
+        link: "#",
       },
       {
         title: "Lehar Khan & Lico Brand",
@@ -419,14 +396,14 @@ var SITE_CONFIG = {
         description: "Commercial brand campaign and social media reel edits.",
         image: "assets/images/lehar-khan.png",
         imagePosition: "center 32%",
-        link: "#"
+        link: "#",
       },
       {
         title: "K Raheja",
         category: "COMMERCIAL & REAL ESTATE",
         description: "Commercial showcase and architectural visual reel.",
         image: "assets/images/k-raheja.png",
-        link: "#"
+        link: "#",
       },
       {
         title: "Jedi Customs",
@@ -434,38 +411,67 @@ var SITE_CONFIG = {
         description: "Custom automotive builds and high-energy reel series.",
         image: "assets/images/jedi-custom.png",
         imagePosition: "center 38%",
-        link: "#"
+        link: "#",
       },
       {
         title: "Jack & Jones Junior",
         category: "FASHION & EVENT REEL",
-        description: "Halloween party event coverage and high-energy brand reel.",
+        description:
+          "Halloween party event coverage and high-energy brand reel.",
         image: "assets/images/jack-and-jones.png",
         imagePosition: "center center",
-        link: "#"
-      }
+        link: "#",
+      },
     ],
 
-    // Internal data: video sources for each folder (indexed by folder index in videos array)
     videoSources: [
-      // Folder 0 (Automotive Showcase) - 2 videos
-      { title: "Xtreme Reflection - Valley Run", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587679/Xtreme_reflection_-_valley_run_reel_1.mp4", folderIndex: 0 },
-      { title: "Honda City Long Form", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587622/honda-city-hd.mp4", folderIndex: 0 },
-      // Folder 1 (Rider Girl Vishaka) - 1 video
-      { title: "Rider Girl Vishaka", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587697/rider-girl-vishaka-final.mp4", folderIndex: 1 },
-      // Folder 2 (Lehar Khan & Lico Brand) - 2 videos
-      { title: "Lehar Khan Reel", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587591/lehar-khan-hd.mp4", folderIndex: 2 },
-      { title: "Lico Brand Post", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587652/lico_brand_post_1.mp4", folderIndex: 2 },
-      // Folder 3 (K Raheja) - 1 video
-      { title: "K Raheja", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587705/Valletta_KRC_1_october_juhu__reel.mp4", folderIndex: 3 },
-      // Folder 4 (Jedi Customs) - 2 videos
-      { title: "Jedi Customs Reel 1", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587701/jedi_customs_reel_1_1.mp4", folderIndex: 4 },
-      { title: "Jedi Customs Reel 2", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587680/jedi_customs_reel_2_1.mp4", folderIndex: 4 },
-      // Folder 5 (Jack & Jones Junior) - 1 video
-      { title: "Jack & Jones Junior Halloween Party", src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587663/jack_and_jones_junior_halloween_party_reel_1.mp4", folderIndex: 5 }
+      {
+        title: "Xtreme Reflection - Valley Run",
+        src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587679/Xtreme_reflection_-_valley_run_reel_1.mp4",
+        folderIndex: 0,
+      },
+      {
+        title: "Honda City Long Form",
+        src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587622/honda-city-hd.mp4",
+        folderIndex: 0,
+      },
+      {
+        title: "Rider Girl Vishaka",
+        src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587697/rider-girl-vishaka-final.mp4",
+        folderIndex: 1,
+      },
+      {
+        title: "Lehar Khan Reel",
+        src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587591/lehar-khan-hd.mp4",
+        folderIndex: 2,
+      },
+      {
+        title: "Lico Brand Post",
+        src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587652/lico_brand_post_1.mp4",
+        folderIndex: 2,
+      },
+      {
+        title: "K Raheja",
+        src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587705/Valletta_KRC_1_october_juhu__reel.mp4",
+        folderIndex: 3,
+      },
+      {
+        title: "Jedi Customs Reel 1",
+        src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587701/jedi_customs_reel_1_1.mp4",
+        folderIndex: 4,
+      },
+      {
+        title: "Jedi Customs Reel 2",
+        src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587680/jedi_customs_reel_2_1.mp4",
+        folderIndex: 4,
+      },
+      {
+        title: "Jack & Jones Junior Halloween Party",
+        src: "https://res.cloudinary.com/mec6mcyh/video/upload/v1796587663/jack_and_jones_junior_halloween_party_reel_1.mp4",
+        folderIndex: 5,
+      },
     ],
 
-    // Legacy items array for backwards compatibility
     items: [
       {
         title: "Urban Moto Chronicles",
@@ -487,7 +493,7 @@ var SITE_CONFIG = {
           "assets/images/3RD_4564.jpg",
           "assets/images/126A8191.jpg",
           "assets/images/126A8235.jpg",
-          "assets/images/126A8254.jpg"
+          "assets/images/126A8254.jpg",
         ],
       },
       {
@@ -508,7 +514,7 @@ var SITE_CONFIG = {
           "assets/images/1-7.jpg",
           "assets/images/1-8.jpg",
           "assets/images/1-9.jpg",
-          "assets/images/1.jpg"
+          "assets/images/1.jpg",
         ],
       },
       {
@@ -527,7 +533,7 @@ var SITE_CONFIG = {
           "assets/images/126A6574.jpg",
           "assets/images/126A6809.jpg",
           "assets/images/IMG_9544.JPG",
-          "assets/images/IMG_9545.JPG"
+          "assets/images/IMG_9545.JPG",
         ],
       },
       {
@@ -546,7 +552,7 @@ var SITE_CONFIG = {
           "assets/images/valleyrun 2025-123.jpg",
           "assets/images/valleyrun 2025-131.jpg",
           "assets/images/valleyrun 2025-31.jpg",
-          "assets/images/01-424.jpg"
+          "assets/images/01-424.jpg",
         ],
       },
       {
@@ -563,7 +569,7 @@ var SITE_CONFIG = {
           "assets/images/valleyrun 2025-1181.jpg",
           "assets/images/1-809.jpg",
           "assets/images/1-794.jpg",
-          "assets/images/1-766.jpg"
+          "assets/images/1-766.jpg",
         ],
       },
       {
@@ -583,7 +589,7 @@ var SITE_CONFIG = {
           "assets/images/3RD_7565.jpg",
           "assets/images/3RD_7576.jpg",
           "assets/images/3RD_7578.jpg",
-          "assets/images/3RD_7603.jpg"
+          "assets/images/3RD_7603.jpg",
         ],
       },
     ],
@@ -647,8 +653,8 @@ var SITE_CONFIG = {
     email: "dualframemedia@gmail.com",
     phone: "+91 80974 88190",
     address: null,
-    formAction: "https://api.web3forms.com/submit", // form submission URL (Web3Forms endpoint)
-    accessKey: "dce98cb2-680c-451f-867a-58067a6888aa", // Web3Forms access key
+    formAction: "https://api.web3forms.com/submit",
+    accessKey: "dce98cb2-680c-451f-867a-58067a6888aa",
     socialLinks: [
       {
         platform: "Instagram",

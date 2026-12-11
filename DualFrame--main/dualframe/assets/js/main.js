@@ -1,9 +1,9 @@
 /**
- * ============================================================
- *  SITE ENGINE — Renders every page from SITE_CONFIG
- * ============================================================
- *  Detects which page it's on by checking for element IDs,
- *  then renders only the relevant sections.
+- ============================================================
+-  SITE ENGINE — Renders every page from SITE_CONFIG
+- ============================================================
+-  Detects which page it's on by checking for element IDs,
+-  then renders only the relevant sections.
  */
 
 /* ── Theme (light / dark) ────────────────────────────────── */
@@ -199,17 +199,11 @@ function renderHero(hero) {
     e.style.backgroundSize = 'cover'; e.style.backgroundPosition = 'center';
   }
 
-  // Ticker: one group = the phrase repeated 6x (wider than any screen).
-  // The track holds two identical groups and animates to -50% for a seamless loop.
-  const phrase = 'Dual Frame Media · You Dream It · We Frame It · Creative Media ·';
-  const tickerGroup = `<div class="ticker-group">${Array(6).fill(`<span>${phrase}</span>`).join('')}</div>`;
-
   e.innerHTML = `
     <div class="container">
       <div class="hero-content">
         <p class="hero-eyebrow"><span></span> Video Production · Photography · Social Media</p>
         <h1>${hero.headline}</h1>
-        <p>${hero.subheadline}</p>
         <div class="hero-buttons">
           ${hero.ctaPrimary ? `<a href="${hero.ctaPrimary.href}" class="btn btn-primary">${hero.ctaPrimary.text}</a>` : ''}
           ${hero.ctaSecondary ? `<a href="${hero.ctaSecondary.href}" class="btn btn-secondary">${hero.ctaSecondary.text}</a>` : ''}
@@ -220,11 +214,6 @@ function renderHero(hero) {
         <div class="camera-wrapper">
           <img src="assets/images/hero-camera.png" alt="Vintage Silver and Black Rangefinder Cinema Camera" class="camera-image" width="720" height="580">
         </div>
-      </div>
-    </div>
-    <div class="hero-ticker" aria-hidden="true">
-      <div class="ticker-track">
-        ${tickerGroup}${tickerGroup}
       </div>
     </div>`;
 }
